@@ -1,0 +1,7 @@
+[project]
+name = "yoink-devicehunt"
+version = "0.1.0"
+requires-python = ">=3.14"
+dependencies = [
+    "scrapy>=2.14.2",
+]
